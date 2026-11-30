@@ -15,14 +15,38 @@
   --arrondi: 0.5rem;
 }
 
-/* 5. Largeur limitée et centrée */
+/* Largeur limitée et centrée */
 .cv {
   max-width: 60rem;
   margin: 0 auto;
   padding: var(--espace-md);
 }
 
-/* 4. En-tête : photo et texte côte à côte */
+.cv__theme{
+  border-radius: var(--arrondi);
+  margin-bottom: var(--espace-md);
+  padding: var(--espace-sm) var(--espace-md);
+}
+
+body.mode-sombre {
+  background-color: #111827;
+  color: #f3f4f6;
+}
+
+body.mode-sombre a {
+  color: #93c5fd;
+}
+
+body.mode-sombre .competences__item {
+  background-color: #374151;
+}
+
+body.mode-sombre .competences__item--principale {
+  background-color: var(--couleur-accent);
+  color: var(--couleur-sur-accent);
+}
+
+/* En-tête */
 .cv__entete {
   display: flex;
   flex-wrap: wrap;
@@ -39,7 +63,7 @@
   flex: 1 1 100%;
 }
 
-/* 4. Étiquettes de compétences qui passent à la ligne */
+/* Étiquettes de compétences qui passent à la ligne */
 .competences {
   display: flex;
   flex-wrap: wrap;
@@ -59,13 +83,13 @@
   color: var(--couleur-sur-accent);
 }
 
-/* 7. Focus clavier visible */
+/* Focus clavier visible */
 :focus-visible {
   outline: 0.125rem solid var(--couleur-focus);
   outline-offset: 0.125rem;
 }
 
-/* 6. Mobile d'abord : une colonne par défaut, deux colonnes dès 768px */
+/* Mobile d'abord deux colonnes dès 768px */
 .rubrique {
     width: 100%;
   }

@@ -12,6 +12,7 @@
     
       <h1 class="cv__nom">Adam</h1>
       <p class="cv__titre">Développeur Web Full Stack – Laravel & React</p>
+      <button class="cv__theme" type="button">Mode sombre</button>
     
     <img class="cv__photo" src="photo_adam.jpg" alt="Portrait d'Adam, étudiant en développement digital" width="150" height="150">
     <ul class="coordonnees">
@@ -26,10 +27,15 @@
     <section class="rubrique rubrique--large">
       <h2 class="rubrique__titre">Profil</h2>
       <p>
-        Étudiant en deuxième année de Développement Digital (option Web Full Stack),
-        spécialisé en Laravel et React. Rigoureux, attaché à un code propre et
-        maintenable ainsi qu'à une expérience utilisateur soignée. À la recherche
-        d'un premier poste de développeur junior.
+        Passionné par la transformation des idées en solutions numériques
+        fonctionnelles et intuitives, j’aborde chaque projet avec un œil attentif aux
+        détails et un engagement constant à écrire un code propre et maintenable. Je
+        développe des applications avec un objectif clair, de la précision et une forte
+        attention portée à l’expérience utilisateur. J’accorde une grande importance à
+        la collaboration, à une communication claire et à l’apprentissage continu, ce
+        sont des éléments essentiels pour être efficace dans des environnements
+        dynamiques. Que je travaille de façon autonome ou en équipe, je cherche
+        toujours à apporter de la valeur et à progresser à travers chaque défi.
       </p>
     </section>
 
@@ -100,5 +106,13 @@
     </ul>
   </footer>
 
+  <script>
+    const themeButton = document.querySelector(".cv__theme");
+
+    themeButton.addEventListener("click", () => {
+      const isDarkMode = document.body.classList.toggle("mode-sombre");
+      themeButton.textContent = isDarkMode ? "Mode clair" : "Mode sombre";
+    });
+  </script>
 </body>
 </html>
